@@ -71,7 +71,7 @@ Check your environment anytime with:
 ## Installation
 
 ```sh
-git clone <your-repo-url> caelestia-desktop-clock
+git clone https://github.com/Mohit-Bhole/Caelestia-desktop-clock.git caelestia-desktop-clock
 cd caelestia-desktop-clock
 ./scripts/install.sh
 ```
