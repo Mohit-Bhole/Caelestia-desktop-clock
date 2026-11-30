@@ -1,0 +1,23 @@
+# User's local runtime configuration (config/default.json is the tracked template)
+config.json
+
+# Compiled QML / JS cache
+*.qmlc
+*.jsc
+
+# Runtime logs & temporary files
+*.log
+*.qslog
+*.tmp
+*.bak
+*.backup
+*.orig
+*.swp
+*~
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
