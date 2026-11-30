@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Caelestia Desktop Clock
+GenericName=Desktop Clock Settings
+Comment=Configure Caelestia Desktop Clock themes, colours, and appearance
+Icon=preferences-system-time
+Exec=sh -c 'qs -c desktop-clock ipc call settings toggle || qs -p "${XDG_CONFIG_HOME:-$HOME/.config}/quickshell/desktop-clock/settings.qml"'
+Terminal=false
+Categories=Settings;DesktopSettings;Utility;
+Keywords=clock;desktop;caelestia;quickshell;theme;settings;
+StartupNotify=false
+

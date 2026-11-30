@@ -71,20 +71,28 @@ Check your environment anytime with:
 ## Installation
 
 ```sh
-git clone https://github.com/Mohit-Bhole/Caelestia-desktop-clock.git caelestia-desktop-clock
-cd caelestia-desktop-clock
+git clone https://github.com/Mohit-Bhole/Caelestia-desktop-clock.git
+cd Caelestia-desktop-clock
 ./scripts/install.sh
 ```
 
-The installer targets `$XDG_CONFIG_HOME/quickshell/desktop-clock` and **never overwrites** an existing `config.json`.
+The installer:
+- Installs to `$XDG_CONFIG_HOME/quickshell/desktop-clock` and **never overwrites** an existing `config.json`.
+- Installs a `.desktop` application entry (`$XDG_DATA_HOME/applications/caelestia-desktop-clock.desktop`) so **Caelestia Desktop Clock** is searchable from your application launcher.
+- Adds the blur layer rule and autostart (`qs -c desktop-clock`) to `~/.config/caelestia/hypr-user.lua` (or `~/.config/hypr/hyprland.conf`) if not already present, leaving existing user rules untouched.
+- Starts the desktop clock automatically.
 
 To uninstall (preserving `config.json` by default; pass `--purge` to remove everything):
 ```sh
 ./scripts/uninstall.sh
 ```
 
+`uninstall.sh` cleanly removes the `.desktop` entry and only the managed blocks added by `install.sh` without touching your other Hyprland/Caelestia settings.
+
 ## Usage
 
+- **Application Launcher**: Search for **Caelestia Desktop Clock** to open the Control Centre.
+- **Terminal / Keybind**:
 ```sh
 # Start the transparent desktop clock
 qs -c desktop-clock
@@ -96,7 +104,7 @@ qs -c desktop-clock ipc call settings toggle
 qs -p ~/.config/quickshell/desktop-clock/settings.qml
 ```
 
-For Hyprland autostart and layer rules, see [`integrations/hyprland/desktop-clock.conf`](integrations/hyprland/desktop-clock.conf).
+Repository: [https://github.com/Mohit-Bhole/Caelestia-desktop-clock](https://github.com/Mohit-Bhole/Caelestia-desktop-clock)
 
 ## Configuration & Documentation
 
